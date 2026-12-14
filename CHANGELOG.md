@@ -5,6 +5,7 @@
 ### Bug fixes
 
 * Fixed hover and other requests landing on the wrong shape after opening a Smithy file whose text differs from the file on disk, like unsaved changes or other line endings ([#337](https://github.com/smithy-lang/smithy-language-server/pull/337))
+* Fixed hover and completion in a build file finding the wrong key after opening it with text that differs from the file on disk, and closing a build file not discarding its unsaved changes ([#338](https://github.com/smithy-lang/smithy-language-server/pull/338))
 
 ### Other
 
